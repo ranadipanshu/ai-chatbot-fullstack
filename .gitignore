@@ -1,0 +1,14 @@
+node_modules
+dist
+.env
+.env.local
+*.log
+# Backend
+chatbot_backend/venv/
+chatbot_backend/db.sqlite3
+chatbot_backend/.env
+chatbot_backend/__pycache__/
+chatbot_backend/*/__pycache__/
+chatbot_backend/*/*/__pycache__/
+chatbot_backend/.idea/
+*.pyc
